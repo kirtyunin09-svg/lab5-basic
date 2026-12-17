@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Прошивка устройства — РЭС</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Блок 1: шапка страницы -->
+    <header class="firmware-header">
+        <h1 class="firmware-header__title">Страница прошивки</h1>
+        <span class="firmware-header__badge">v2.4.1</span>
+    </header>
+
+    <!-- Блок 2: каркас — боковая панель + рабочая область -->
+    <div class="firmware-layout">
+        <!-- Блок 3: боковая панель -->
+        <aside class="firmware-sidebar">
+            <h2 class="firmware-sidebar__heading">Разделы</h2>
+            <nav class="firmware-nav">
+                <a class="firmware-nav__link firmware-nav__link--active" href="#">Текущая</a>
+                <a class="firmware-nav__link" href="#">Архив</a>
+                <a class="firmware-nav__link" href="#">Загрузка</a>
+                <a class="firmware-nav__link" href="#">Журнал</a>
+            </nav>
+        </aside>
+
+        <!-- Блок 4: рабочая область -->
+        <main class="firmware-main">
+            <!-- Блок 5: сводка о прошивке -->
+            <section class="firmware-summary">
+                <div class="firmware-summary__item">
+                    <span class="firmware-summary__label">Версия</span>
+                    <span class="firmware-summary__value">2.4.1</span>
+                </div>
+                <div class="firmware-summary__item">
+                    <span class="firmware-summary__label">Дата сборки</span>
+                    <span class="firmware-summary__value">2026-11-15</span>
+                </div>
+                <div class="firmware-summary__item">
+                    <span class="firmware-summary__label">Размер</span>
+                    <span class="firmware-summary__value">18,4 МБ</span>
+                </div>
+            </section>
+
+            <!-- Блок 6: кнопки загрузки -->
+            <section class="firmware-actions">
+                <button class="firmware-actions__btn firmware-actions__btn--primary" type="button">
+                    Загрузить прошивку
+                </button>
+                <button class="firmware-actions__btn" type="button">
+                    Проверить обновления
+                </button>
+                <button class="firmware-actions__btn" type="button">
+                    Откатить
+                </button>
+            </section>
+
+            <!-- Блок 7: журнал -->
+            <section class="firmware-log">
+                <h2 class="firmware-log__title">Журнал операций</h2>
+                <ul class="firmware-log__list">
+                    <li class="firmware-log__item">10:02 — проверка целостности пройдена</li>
+                    <li class="firmware-log__item">10:05 — загрузка начата</li>
+                    <li class="firmware-log__item firmware-log__item--warning">10:07 — прервано пользователем</li>
+                    <li class="firmware-log__item">10:12 — повторный запуск</li>
+                </ul>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
